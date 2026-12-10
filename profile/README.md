@@ -31,7 +31,7 @@ The language is tiny at its core; the large function library is written in Trail
 ## Repositories
 
 - [**spec**](https://github.com/trail-language/spec) is the versioned language specification: EBNF grammar, reference, and standard library.
-- [**trail-py**](https://github.com/trail-language/trail-py) is the reference implementation (Python).
+- [**trail-lang**](https://github.com/trail-language/trail-lang) is the reference implementation (Python).
 
 ## Install
 
